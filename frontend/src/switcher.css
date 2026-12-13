@@ -1,0 +1,38 @@
+.switcher {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 999;
+  display: flex;
+  gap: .5rem;
+  background: rgba(10,15,25,.85);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 100px;
+  padding: .4rem;
+}
+
+.switcher__btn {
+  padding: .55rem 1.25rem;
+  border-radius: 100px;
+  font-size: .8rem;
+  font-weight: 700;
+  color: rgba(255,255,255,.6);
+  transition: background .25s, color .25s;
+  white-space: nowrap;
+}
+
+.switcher__btn:hover {
+  background: rgba(255,255,255,.1);
+  color: #fff;
+}
+
+.switcher__btn--gold {
+  color: #c9973a;
+}
+
+.switcher__btn--gold:hover {
+  background: rgba(201,151,58,.15);
+  color: #e8b96a;
+}

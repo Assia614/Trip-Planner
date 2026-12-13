@@ -1,0 +1,84 @@
+.tp-value {
+  padding: 6rem 2rem;
+  background-color: var(--tp-bg);
+  position: relative;
+  overflow: hidden;
+}
+
+.tp-value__container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.tp-value__header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 4rem;
+}
+
+.tp-value__title {
+  font-size: 2.5rem;
+  font-weight: 400;
+  color: var(--tp-text);
+  margin-bottom: 1.5rem;
+  font-family: 'Playfair Display', serif;
+}
+
+.tp-value__title-em {
+  color: var(--tp-gold);
+  font-style: italic;
+}
+
+.tp-value__desc {
+  color: var(--tp-text-light);
+  line-height: 1.7;
+  font-size: 1.1rem;
+}
+
+.tp-value__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.tp-value__card {
+  background: var(--tp-card-bg);
+  border: 1px solid var(--tp-border);
+  padding: 2.5rem 2rem;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+.tp-value__card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  border-color: var(--tp-gold);
+}
+
+.tp-value__icon {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.tp-value__card-title {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--tp-text);
+  margin-bottom: 1rem;
+}
+
+.tp-value__card-desc {
+  color: var(--tp-text-light);
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .tp-value {
+    padding: 4rem 1rem;
+  }
+  .tp-value__title {
+    font-size: 2rem;
+  }
+}

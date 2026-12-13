@@ -1,0 +1,107 @@
+/* ============================================
+   TRIP PLANNER — Global Design Tokens
+   ============================================ */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap');
+
+.tp {
+  --tp-gold: #c9973a;
+  --tp-gold-light: #e8b96a;
+  --tp-sand: #f5e6c8;
+  --tp-sand-pale: #fdf8f0;
+  --tp-rust: #b85c38;
+  --tp-teal: #1b6b6b;
+  --tp-teal-light: #2a9090;
+  --tp-navy: #0e1829;
+  --tp-navy-mid: #172035;
+  --tp-slate: #2d3d55;
+  --tp-white: #ffffff;
+  --tp-text: #0e1829;
+  --tp-muted: #7a8699;
+  --tp-border: rgba(201,151,58,.2);
+  --tp-radius-sm: 10px;
+  --tp-radius-md: 18px;
+  --tp-radius-lg: 26px;
+  --tp-radius-xl: 40px;
+  --tp-shadow-sm: 0 2px 12px rgba(14,24,41,.08);
+  --tp-shadow-md: 0 8px 32px rgba(14,24,41,.14);
+  --tp-shadow-lg: 0 20px 60px rgba(14,24,41,.22);
+  --tp-transition: .3s cubic-bezier(.4,0,.2,1);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: var(--tp-text);
+  background: var(--tp-white);
+  overflow-x: hidden;
+}
+
+/* ============================================
+   TRIP PLANNER — Authenticated Dashboard
+   ============================================ */
+
+.tp-dashboard {
+  padding: 100px 0 60px; /* Offset for navbar */
+  background: var(--tp-sand-pale);
+  min-height: 100vh;
+}
+
+.tp-dashboard__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.tp-dashboard__hero {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.tp-dashboard__hero h2 {
+  font-family: 'Syne', sans-serif;
+  font-size: 32px;
+  color: var(--tp-navy);
+  margin-bottom: 8px;
+}
+
+.tp-dashboard__hero p {
+  color: var(--tp-muted);
+  font-size: 16px;
+}
+
+.tp-dashboard__tabs {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 30px;
+  border-bottom: 2px solid rgba(14, 24, 41, 0.05);
+  padding-bottom: 16px;
+}
+
+.tp-dashboard__tab {
+  background: none;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--tp-muted);
+  cursor: pointer;
+  border-radius: var(--tp-radius-sm);
+  transition: var(--tp-transition);
+}
+
+.tp-dashboard__tab:hover {
+  background: rgba(14, 24, 41, 0.03);
+  color: var(--tp-navy);
+}
+
+.tp-dashboard__tab.active {
+  background: var(--tp-white);
+  color: var(--tp-navy);
+  box-shadow: var(--tp-shadow-sm);
+}
+
+.tp-dashboard__content {
+  animation: tabFadeIn 0.4s ease-out;
+}
+
+@keyframes tabFadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,146 @@
+.tv-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.tv-title {
+  text-align: center;
+  color: var(--tp-navy, #0e1829);
+  font-family: 'Syne', sans-serif;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.tv-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.tv-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(14, 24, 41, 0.08);
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.tv-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(14, 24, 41, 0.12);
+}
+
+.tv-card-header {
+  padding: 24px;
+  background: #fdf8f0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.tv-emoji {
+  font-size: 32px;
+}
+
+.tv-card-title {
+  margin: 0;
+  font-size: 18px;
+  color: var(--tp-navy, #0e1829);
+  font-weight: 700;
+}
+
+.tv-description {
+  padding: 20px 24px 0;
+  margin: 0;
+  color: var(--tp-muted, #7a8699);
+  font-size: 15px;
+  line-height: 1.5;
+  flex: 1;
+}
+
+.tv-vote-section {
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tv-vote-count {
+  display: flex;
+  flex-direction: column;
+}
+
+.tv-count-number {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--tp-navy, #0e1829);
+}
+
+.tv-count-label {
+  font-size: 12px;
+  text-transform: uppercase;
+  color: var(--tp-muted, #7a8699);
+  letter-spacing: 1px;
+}
+
+.tv-vote-button {
+  border: none;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 100px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.tv-vote-button:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+.tv-vote-button:active {
+  transform: scale(0.95);
+}
+
+.tv-stats {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+  background: var(--tp-navy, #0e1829);
+  padding: 24px;
+  border-radius: 16px;
+  color: white;
+}
+
+.tv-stat-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 200px;
+}
+
+.tv-stat-label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 8px;
+}
+
+.tv-stat-value {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .tv-grid {
+    grid-template-columns: 1fr;
+  }
+}
